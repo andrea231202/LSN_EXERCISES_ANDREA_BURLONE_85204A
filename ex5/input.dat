@@ -1,0 +1,12 @@
+SIM     0
+DIM      3
+SYSTEM   orbitals     100     1.5
+DELTA    1
+STEPS    10000
+PTRANS   1  
+PSTART   1  1   1
+FLAG    0
+
+ENDINPUT
+
+N.B probability 0 (uniform), 1 (gaussian), 2 (exponential), 3 (cauchy)

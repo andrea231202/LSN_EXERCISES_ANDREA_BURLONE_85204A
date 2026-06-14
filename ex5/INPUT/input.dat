@@ -1,0 +1,8 @@
+DIM         3
+DELTA       1
+STEPS       100000
+PTRANS      0
+PSTART      0 -1.0 1.0  
+SYSTEM      100 0
+SIM         0
+ENDINPUT
